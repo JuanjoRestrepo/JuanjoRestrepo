@@ -11,7 +11,7 @@
 </p>
 
 # 🔥 Current Focus
-- 🔭 Leading development on [**Master Degree Thesis**](https://github.com/JuanjoRestrepo/Master-Data-Science/tree/main/TESIS)
+- 🔭 Leading development on [**Master Degree Thesis**](https://github.com/JuanjoRestrepo/Trabajo-de-Grado-WSI-MIL)
 - ⚽ Building an End-to-End [**World Cup 2026 Prediction Engine**](https://github.com/JuanjoRestrepo/worldcup-2026-prediction)
 - 🌱 Currently learning: **MLOps, Cloud Infrastructure & Power BI**
 - 📫 Reach me at: **restrepojuanjo@gmail.com**

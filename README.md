@@ -12,8 +12,8 @@
 
 # 🔥 Current Focus
 - 🔭 Leading development on [**Master Degree Thesis**](https://github.com/JuanjoRestrepo/Trabajo-de-Grado-WSI-MIL)
-- ⚽ Building an End-to-End [**World Cup 2026 Prediction Engine**](https://github.com/JuanjoRestrepo/worldcup-2026-prediction)
-- 🌱 Currently learning: **MLOps, Cloud Infrastructure & Power BI**
+- ⚽ Building an End-to-End [**Formula 1 Predictor Web App**](https://github.com/JuanjoRestrepo/f1_2026_predictions)
+- 🌱 Currently learning: **Databricks, MLOps & Automation**
 - 📫 Reach me at: **restrepojuanjo@gmail.com**
 - 🎯 Fun Fact: I speak 3 languages: 
   <img src="https://abs.twimg.com/emoji/v2/72x72/1f1e8-1f1f4.png" width="20"> / 

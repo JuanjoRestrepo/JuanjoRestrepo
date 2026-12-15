@@ -2,7 +2,9 @@
 <h1 align="center">👋 Hello World! I'm Juan Jose Restrepo Rosero</h1>
 <h3 align="center">💻 Computer & Electronics Engineer | Data Scientist | MLOps | 🇨🇴 Colombian Developer</h3>
 
-<img align="right" alt="Coding" width="400" style="border-radius:10px; margin-top:20px" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmN0aGwzdXdhczdjcmI1OHV0dnBxdTZvcnZoZDE3ajZzaGFsMWF6aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
+<table>
+<tr>
+<td width="60%" valign="top">
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=juanjorestrepo&label=Profile%20views&color=0e75b6&style=flat" alt="juanjorestrepo" />
@@ -11,25 +13,36 @@
   </a>
 </p>
 
-# 🔥 Current Focus
+<h2>🔥 Current Focus</h2>
 
-- 🎓 Completed my [**Master's Thesis: Binary Multiple Instance Learning for Whole Slide Image Classification**](https://github.com/JuanjoRestrepo/Trabajo-de-Grado-WSI-MIL).
-- ⚽ Exploring machine learning and predictive analytics through my [**Formula 1 Prediction Project**](https://github.com/JuanjoRestrepo/f1_2026_predictions).
-- 🌱 Working with **Data Engineering, Databricks, MLOps, Machine Learning & Automation**.
-- 👨‍💻 Explore my projects and technical work at [**juanjorestrepo.github.io**](https://juanjorestrepo.github.io/).
-- 📫 Reach me at: **restrepojuanjo@gmail.com**
-- 🎯 Fun Fact: I speak 3 languages:
-  <img src="https://abs.twimg.com/emoji/v2/72x72/1f1e8-1f1f4.png" width="20"> /
-  <img src="https://abs.twimg.com/emoji/v2/72x72/1f1fa-1f1f8.png" width="20"> /
-  <img src="https://abs.twimg.com/emoji/v2/72x72/1f1e9-1f1ea.png" width="20">
+<ul>
+  <li>🎓 Completed my <a href="https://github.com/JuanjoRestrepo/Trabajo-de-Grado-WSI-MIL"><strong>Master's Thesis: Binary Multiple Instance Learning for Whole Slide Image Classification</strong></a>.</li>
+  <li>⚽ Exploring machine learning and predictive analytics through my <a href="https://github.com/JuanjoRestrepo/f1_2026_predictions"><strong>Formula 1 Prediction Project</strong></a>.</li>
+  <li>🌱 Working with <strong>Data Engineering, Databricks, MLOps, Machine Learning & Automation</strong>.</li>
+  <li>👨‍💻 Explore my projects and technical work at <a href="https://juanjorestrepo.github.io/"><strong>juanjorestrepo.github.io</strong></a>.</li>
+  <li>📫 Reach me at: <strong>restrepojuanjo@gmail.com</strong></li>
+  <li>🎯 Fun Fact: I speak 3 languages:
+    <img src="https://abs.twimg.com/emoji/v2/72x72/1f1e8-1f1f4.png" width="20" alt="Colombian Spanish"> /
+    <img src="https://abs.twimg.com/emoji/v2/72x72/1f1fa-1f1f8.png" width="20" alt="English"> /
+    <img src="https://abs.twimg.com/emoji/v2/72x72/1f1e9-1f1ea.png" width="20" alt="German">
+    and love cultural exchange!
+  </li>
+</ul>
 
-and love cultural exchange!
+</td>
+<td width="40%" valign="middle" align="center">
+  <img
+    alt="Coding"
+    width="400"
+    src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmN0aGwzdXdhczdjcmI1OHV0dnBxdTZvcnZoZDE3ajZzaGFsMWF6aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"
+  >
+</td>
+</tr>
+</table>
 
-<br clear="right" />
+<hr>
 
----
-
-# 🌐 Connect With Me
+<h1>🌐 Connect With Me</h1>
 
 <p align="center">
   <a href="https://linkedin.com/in/juanjorestreporosero" target="_blank">
